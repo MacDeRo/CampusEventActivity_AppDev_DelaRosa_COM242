@@ -31,5 +31,11 @@ Explain:
 1. Why does opening Event Details use an **explicit** Intent?
 2. Why does opening the venue use an **implicit** Intent?
 3. How does the receiver tell **0 seats** apart from **missing** seat data?
+4. 
+Event Details uses an explicit Intent because the app already knows which screen it wants to open, which is EventDetailsActivity.
+The venue uses an implicit Intent because the app wants to open a location and lets Android choose any map app that can handle it.
+The receiver tells 0 seats apart from missing seat data by using -1 as the default value. A value of 0 means there are no seats left, while -1 means the seat information was not sent.
 
-> 
+
+
+
